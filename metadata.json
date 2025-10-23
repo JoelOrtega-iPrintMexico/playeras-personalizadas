@@ -1,0 +1,5 @@
+{
+  "name": "3D T-Shirt Configurator",
+  "description": "An interactive 3D t-shirt configurator where users can change the color and apply their own logo or design.",
+  "requestFramePermissions": []
+}
